@@ -1,0 +1,20 @@
+{
+  "name": "pyproj",
+  "package": "pyproj",
+  "version": "1.0.0",
+  "title": "مكتبة pyproj — الإسقاطات الجغرافية للغة APL",
+  "description": "الإسقاطات الجغرافية. كلمات عربية للغة APL تلف حزمة pyproj.",
+  "entry": "pyproj_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyproj"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyproj"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyproj"
+}
