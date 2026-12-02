@@ -143,16 +143,13 @@ PYPROJ_FUNCS = {
     "باي_بروج_يكسيبتيونس_بروج_خطأ": "pyproj.exceptions.ProjError",
     "باي_بروج_يكسيبتيونس_بيانات_دير_خطأ": "pyproj.exceptions.DataDirError",
     "باي_بروج_يكسيبتيونس_جيود_خطأ": "pyproj.exceptions.GeodError",
-    "باي_بروج_ينومس_CRS_يكستينت_وس": "pyproj.enums.CRSExtentUse",
     "باي_بروج_ينومس_PJ_نوع": "pyproj.enums.PJType",
     "باي_بروج_ينومس_أساس_ينوم": "pyproj.enums.BaseEnum",
     "باي_بروج_ينومس_أساس_ينوم_إنشاء": "pyproj.enums.BaseEnum.create",
     "باي_بروج_ينومس_بروج_فيرسيون": "pyproj.enums.ProjVersion",
     "باي_بروج_ينومس_ترانسفورم_ديريكتيون": "pyproj.enums.TransformDirection",
-    "باي_بروج_ينومس_جريد_افيلابيليتي_وس": "pyproj.enums.GridAvailabilityUse",
     "باي_بروج_ينومس_جيود_ينتيرميديات_علم": "pyproj.enums.GeodIntermediateFlag",
     "باي_بروج_ينومس_وكت_فيرسيون": "pyproj.enums.WktVersion",
-    "باي_بروج_ينومس_ينتيرميديات_CRS_وس": "pyproj.enums.IntermediateCRSUse",
 }
 
 PYPROJ_CONSTS = {

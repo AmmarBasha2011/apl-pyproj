@@ -24,7 +24,7 @@ pip install pyproj
 
 ## الكلمات اللي بتضيفها
 
-**156 عنصراً عربياً** (الدوال: 144، الثوابت: 12).
+**153 عنصراً عربياً** (الدوال: 141، الثوابت: 12).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -162,16 +162,13 @@ pip install pyproj
 | `باي_بروج_يكسيبتيونس_بروج_خطأ` | `pyproj.exceptions.ProjError` | دالة |
 | `باي_بروج_يكسيبتيونس_بيانات_دير_خطأ` | `pyproj.exceptions.DataDirError` | دالة |
 | `باي_بروج_يكسيبتيونس_جيود_خطأ` | `pyproj.exceptions.GeodError` | دالة |
-| `باي_بروج_ينومس_CRS_يكستينت_وس` | `pyproj.enums.CRSExtentUse` | دالة |
 | `باي_بروج_ينومس_PJ_نوع` | `pyproj.enums.PJType` | دالة |
 | `باي_بروج_ينومس_أساس_ينوم` | `pyproj.enums.BaseEnum` | دالة |
 | `باي_بروج_ينومس_أساس_ينوم_إنشاء` | `pyproj.enums.BaseEnum.create` | دالة |
 | `باي_بروج_ينومس_بروج_فيرسيون` | `pyproj.enums.ProjVersion` | دالة |
 | `باي_بروج_ينومس_ترانسفورم_ديريكتيون` | `pyproj.enums.TransformDirection` | دالة |
-| `باي_بروج_ينومس_جريد_افيلابيليتي_وس` | `pyproj.enums.GridAvailabilityUse` | دالة |
 | `باي_بروج_ينومس_جيود_ينتيرميديات_علم` | `pyproj.enums.GeodIntermediateFlag` | دالة |
 | `باي_بروج_ينومس_وكت_فيرسيون` | `pyproj.enums.WktVersion` | دالة |
-| `باي_بروج_ينومس_ينتيرميديات_CRS_وس` | `pyproj.enums.IntermediateCRSUse` | دالة |
 | `باي_بروج_PROJ_فيرسيون_STR` | `pyproj.PROJ_VERSION_STR` | ثابت |
 | `باي_بروج_PROJ_كومبيليد_فيرسيون_STR` | `pyproj.PROJ_COMPILED_VERSION_STR` | ثابت |
 | `باي_بروج_كرس_كوردينات_سيستيم_UNIT_METRE` | `pyproj.crs.coordinate_system.UNIT_METRE` | ثابت |
